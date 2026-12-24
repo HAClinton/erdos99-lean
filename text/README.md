@@ -11,7 +11,7 @@ It is given here unchanged, because this is the file that was time-stamped
 - **The status paragraph at the head of PROOF_FINAL.md is out of date.** Since it was written, two separate AI sessions of this project have each read the whole text. One found no error; the other asked for one missing condition in formula (9.21), which this file already contains.
   Both were models of the same maker as the authors of the text. No mathematician has read it. The text itself is not Lean-checked: Lean checks the theorem, by a proof that differs from this one in places. "Weakest places", at its end, says in the same way that no independent reader has read this version; that too is
   the state before these two readings. The list of risks there is still the best place to start for anyone who wants to test the text.
-- **"None of it is checked in Lean"** (Appendix A) was true when it was written. The Lean proof has since got its own certificate for the same two tables of waves (Table R and Table A) and its own lists of walls. The C++ and Python programs here are not Lean-checked.
+- **"None of it is checked in Lean"** (Appendix A) was true when it was written. The Lean proof has its own certificates and its own lists of walls: version 1.0.0 for the same two tables of waves (Table R and Table A), version 1.1.0 for two other, smaller tables with the bound .198 in place of .2044. The C++ and Python programs here are not Lean-checked.
 - **"The authors"** of the text are AI systems working for this project; see section 8 of the [README](../README.md) at the top.
 
 ## Corrections found since

@@ -2,20 +2,21 @@
 
 Hunter Clinton, Independent researcher (ORCID [0009-0004-5873-7053](https://orcid.org/0009-0004-5873-7053))
 
-Archived copy: https://doi.org/10.5281/zenodo.25584421
+Archived copy: https://doi.org/10.5281/zenodo.25608504. This is version 1.1.0, a smaller Lean proof; the first version, 1.0.0, stays at https://doi.org/10.5281/zenodo.25584421 and under the tag `v1.0.0`.
 
 **The question.** Take n points in the plane, no two closer than distance 1, spread as little as possible: their diameter (the largest
 distance between two of them) is the least that n such points can have. Must three of the points form an equilateral triangle of side 1?
 Paul Erdős asked this for all sufficiently large n ([erdosproblems.com/99](https://www.erdosproblems.com/99)).
 
 **The result.** Yes, for all sufficiently large n. This repository holds a proof in the proof assistant Lean 4. Lean's kernel, the small program that
-checks every step, has accepted it in one complete build of this project's 1,378 files from source, on top of the compiled Mathlib. So the theorem is *Lean-checked*.
+checks every step, has accepted it in one complete build of this project's 1,110 files from source, on top of the compiled Mathlib. So the theorem is *Lean-checked*.
 
 **What is not claimed.**
 
 - No explicit number: the proof says that some N exists, and gives no value for it. It says nothing about any particular n.
-- No second checker has accepted the whole proof yet. A second type checker, nanoda, written in Rust and sharing no code with Lean's kernel, accepts the proof that Erdős 99 follows from the two finite certificates (theorem `erdos_99_of_certificates` with everything it rests on, 86,858 declarations, Mathlib's part included). It has not checked the two certificates themselves, so it has not accepted the final theorem. That part was begun on 23 December 2026 and is paused: 402 of its 37,970 heavy checks are done, none of them refused.
+- No second checker has been run on this version. For version 1.0.0 the type checker nanoda, written in Rust and sharing no code with Lean's kernel, accepts the proof that Erdős 99 follows from that version's two finite certificates (theorem `erdos_99_of_certificates` with everything it rests on, 86,858 declarations, Mathlib's part included). It has not accepted the final theorem of either version.
 - No journal has refereed this work. No mathematician has reviewed it.
+- This is not a second proof of the theorem. It is the same argument with other, smaller certificates; 587 of its 1,110 Lean files are those of version 1.0.0.
 
 ## 1. The statement
 
@@ -44,7 +45,7 @@ distance exactly 1. The theorem of this repository, in [`E99Hoop/Final.lean`](E9
 
 ```lean
 theorem erdos_99_final : type_of% @Erdos99.erdos_99 :=
-  erdos_99_of_certificates PairCert.certificate_R PairCert.certificate_A
+  Slim.W6.Z.erdos_99_Z
 ```
 
 Two remarks. For n = 0 and n = 1 no set has two points at distance 1, so the hypothesis is never met; that has no weight, since only large n count. For each n ≥ 2 an optimal
@@ -84,43 +85,31 @@ and run `lake env lean Check.lean`. The first command prints the statement of se
 These are the three usual axioms of Lean and Mathlib. An unfinished proof would show `sorryAx` here. (The file of formal-conjectures itself holds a `sorry`, since the question is open there.
 Only its statement is used, and the line above shows that the `sorry` isn't.)
 
-**Time and memory.** The whole build is heavy. Of the 1,378 Lean files, 773 (89 MB of 100 MB) are the data of two finite certificates, which the kernel checks by computing.
-
-| part | files | time in our build |
-|---|---|---|
-| everything except the certificates' data: `lake build E99Hoop.Remaining` | 558 | 4,701 s (about 1 h 20 min) |
-| the certificates' data, their checking functions and the final theorem | 820 | 16,995 s (about 4 h 45 min) |
-
-That was one machine with 12 cores and 96 GB of memory; added over the files it is about 40 hours of one core. **The largest data files need up to 32 GB each**, and Lake starts several files at once. On a machine
-with less memory, limit how many: with `LEAN_NUM_THREADS=2 lake build` two ran at a time in our test. `E99Hoop.Remaining` needs none of the data files. It proves the theorem *from* the two certificates as hypotheses.
-The times are for this repository's own files. The first time, Lake also compiles 282 small files of formal-conjectures, which `cache get` doesn't bring; that took about 42 minutes on two cores in our test.
-Our own complete build called Lean directly on the same files, with a script of ours. On 23 and 24 December 2026 the whole package was also built through Lake, on Linux with the compiled Mathlib and formal-conjectures we already had, without an error. It was built in parts, the largest data files two at a time; the plain `lake build` at the end found everything in place and exited 0, and the check above printed the three axioms. In another copy the 282 files of formal-conjectures were built from source, without an error. Not tested: one plain `lake build` from an empty folder, `lake exe cache get`, Windows and macOS.
+**Time and memory.** On one rented Linux machine with 12 cores and 94 GB of memory, one plain `lake build` from an empty build folder took 6,077 s (about 1 h 40 min) with five files at a time and 9,260 s (about 2 h 35 min) with four, both with other work on the machine, and a peak of about 52 GB of memory for all of them together. Mathlib and formal-conjectures were there in compiled form. Lake starts as many files at once as the machine has cores; with less memory, limit how many: `LEAN_NUM_THREADS=2 lake build`.
+The first time, Lake also compiles 282 small files of formal-conjectures, which `cache get` doesn't bring; that took about 42 minutes on two cores in our test. 353 of the 1,110 Lean files (in `E99Hoop/Slim/S04/Dat`) hold the levels of the two finite certificates, which the kernel checks by computing; they take most of the time.
+Not tested: `lake exe cache get` together with this package, Windows and macOS.
 
 **What you can check in about an hour:** that the statement is the one of formal-conjectures; the hashes; that no file holds `sorry`, `axiom`, `native_decide` or another way round the kernel
-(a text search); and, with the compiled Mathlib, a good part of the first line of the table. The certificates take the long run.
+(a text search); and, with the compiled Mathlib, a good part of the files outside `E99Hoop/Slim/S04/Dat`.
 
 ## 3. What has been checked so far, and by what
 
-- **One clean build.** All 1,378 files of this repository were compiled from source by Lean 4.33.1 in a folder of their own, in two stages. The file [`SHA256SUMS`](SHA256SUMS) holds the hashes of these 1,378 files, which are the same here byte for byte, and of the package's other 59 files. Mathlib and formal-conjectures were taken in compiled form, not rebuilt.
-- **What hasn't been tested:** one plain `lake build` from an empty folder (we built the whole package through Lake, but in parts), the download with `lake exe cache get`, and any system but Linux. Section 2 says more.
-- **A second pass of the same kernel.** From the finished build, 36,118 theorems, all those outside the 566 heavy data files, were given to Lean's kernel once more, together with all 42,330 definitions and other constants. All were accepted. Of the heavy
-  files, 15 were given to it again as a whole, chosen so that every kind is represented; the other 551 were checked when they were compiled, in our own build and again in the build through Lake.
-- **Damage tests.** Every damaged copy we tried was refused: a number changed, a bound lowered, a group of cases left out.
+- **One clean build.** One plain `lake build` from an empty build folder compiled all 1,110 files with Lean 4.33.1 on 24 December 2026 and ended without an error. The file [`SHA256SUMS`](SHA256SUMS) holds the hashes of these files and of the package's others; they agreed before and after the build. Mathlib and formal-conjectures were taken in compiled form, not rebuilt.
+- **A second pass of the same kernel.** From a finished build, all 26,132 theorems outside the certificates' evaluations were given to Lean's kernel once more, together with all 7,110 definitions and other constants. All were accepted. The 353 files that hold the certificates' 3,618 evaluations were given to it again as well, one by one and whole. So the kernel has accepted every theorem of this repository twice.
+- **Damage tests.** Every damaged copy we tried was proved false or refused: a margin raised, a digit changed, a level left out, a given case removed.
+- **The statement** was proved equivalent, in Lean, to a sentence written with coordinates and square roots only.
 - **A search for ways round the kernel** in all sources (`axiom`, `sorry`, `native_decide`, `implemented_by`, metaprograms and others) found none.
-- **The second checker:** nanoda (v0.4.33, commit `7aa17cf6d5ac`), a type checker for Lean written in Rust, which uses its own number library and not GMP. It has accepted `erdos_99_of_certificates` with everything it rests on: 86,858 declarations, exported by lean4export v4.33.0; 518 of the 1,378 files hold what
-  that theorem uses. This theorem says that Erdős 99 follows from the two finite certificates. **It is not the final theorem:** nanoda has not checked the two certificates themselves; that part was begun on 23 December 2026 and is paused.
+- **The build was made twice.** An earlier clean build on the same day had the same files but for one comment. All 36,899 definitions, theorems and other constants of the two builds are the same, as a comparison of the compiled files showed. The second pass and the damage tests used the earlier build.
 
-These checks were made within this project, not by independent people. The build was run by the AI session that coordinated the others and also put the last file together. The second pass, the damage tests and the search were made by a separate AI session
-that had written none of the Lean files; it was a model of the same maker as those that wrote them. The second checker was written by other people; another AI session of this project ran it. Nobody outside the project has repeated the build yet. If you do, please open an issue, whatever the outcome.
-
-*Corrected on 24 December 2026: the first version of this page said that nanoda's run over the certificates was still running. It had been stopped shortly before the page was published.*
+These checks were made within this project, not by independent people. The build, and the second pass over the 353 files of the certificates, were run by the AI session that coordinated the others. The rest of the second pass, the damage tests, the equivalence and the search were made by a separate AI session
+that had written none of the Lean files; it was a model of the same maker as those that wrote them. Nobody outside the project has repeated the build yet. If you do, please open an issue, whatever the outcome.
 
 ## 4. What one must trust
 
 1. *That the sentence says what is meant.* It is short, and section 1 says it in words.
 2. *Lean 4.33.1's kernel.* Everyone who relies on mathematics in Lean relies on it.
-3. *Its fast arithmetic on very large whole numbers.* The certificates are checked with eleven built-in functions (addition, subtraction, multiplication, division, remainder, two comparisons, bitwise and, two shifts, power), which the
-   library GMP computes, here on numbers of up to some 10⁸ binary digits. This proof leans on them far harder than usual: about 37,970 separate checks.
+3. *Its fast arithmetic on very large whole numbers.* The certificates are checked with twelve built-in functions (addition, subtraction, multiplication, division, remainder, greatest common divisor, two comparisons, bitwise and, two shifts, power), which the
+   library GMP computes, here on numbers of millions of binary digits. This proof leans on them far harder than usual: 3,618 separate evaluations.
 4. *Three axioms:* propext, Classical.choice, Quot.sound.
 5. *Mathlib and formal-conjectures as compiled at the pinned versions.* We used their compiled files as they stand.
 6. *The machine:* one rented computer did the build.
@@ -132,21 +121,23 @@ One needn't trust Lean's tactics, the programs that found the certificates, thei
 1. Suppose the claim fails for arbitrarily large n. Then for such n there is an optimal set without a unit triangle; choose one with the fewest pairs at distance 1. For large n its pairs at distance 1 are exactly the sides of its convex hull, a polygon with
    all sides of length 1, and every other point lies strictly inside: a "bare hoop".
 2. A set with so small a diameter must look like the triangular lattice almost everywhere inside, in one or several directions. A boundary between two directions costs area, and so does a rim that doesn't fit the lattice. Two finite certificates give a lower bound for
-   these costs, .2044 per unit of length.
+   these costs. In this version's Lean proof it is .198 per unit of length; in version 1.0.0 and in the written proof it is .2044.
 3. Comparing with sets built by hand and by computer shows that a set with several directions, or with a wrong rim, wouldn't be optimal. So one lattice direction fills nearly the whole disk.
 4. A round rim meets one lattice at every angle. Near one of these angles a rim of unit sides costs more than another rim that one can build there, which contradicts the optimality.
 
-The Lean proof goes its own way in places; `text/` holds a written proof of the same theorem. The Lean theorem doesn't rest on that text.
+The certificates of this version are 2,331 panels in 2,322 levels: on each, Lean's kernel checks by computing that a sum of waves stays negative for a range of triangles.
+
+The Lean proof goes its own way in places; `text/` holds a written proof of the same theorem, with the certificates of version 1.0.0. The Lean theorem doesn't rest on that text.
 
 ## 6. What is where
 
 | folder or file | content |
 |---|---|
 | `E99Hoop/Final.lean` | the theorem |
-| `E99Hoop/Remaining.lean` | the theorem from the two certificates as hypotheses |
 | `E99Hoop/SecOne`, `LargeCell`, `Close` | step 1, the reduction to the bare hoop |
 | `E99Hoop/Lattice`, `Delaunay`, `Limit`, `Dens` | lattices in a set, limits, costs as densities |
-| `E99Hoop/Wave`, `Cert`, `Sound`, `Poly` | the lower bound for the costs: its two certificates (`Cert/Data`), and why they prove it |
+| `E99Hoop/Wave`, `Cert`, `Sound`, `Poly` | the lower bound for the costs: what a certificate must show, and why that proves it |
+| `E99Hoop/Slim` | what is new in this version: the two smaller certificates (`S02`, `S04`, `S05`, `W3`, `W6`; the data in `S04/Dat`) and a last part of the proof that needs only .198 (`S01`, `S03`, `S06`, `S08`, `S12`, `S18`) |
 | `E99Hoop/Wall` | flat walls and what they cost, with their own lists of data |
 | `E99Hoop/Exchange`, `Block`, `Rim`, `RimThirty`, `Corner`, `Cut`, `ShortRun`, `Zigzag`, `Box`, `Price` | the comparisons of steps 3 and 4 |
 | `E99Hoop/Interfaces` | the statements that join the parts |
@@ -155,8 +146,8 @@ The Lean proof goes its own way in places; `text/` holds a written proof of the 
 | `text/` | the written proof, its certificates and programs, and what to know before reading it: [`text/README.md`](text/README.md) |
 | `lakefile.toml`, `lake-manifest.json`, `lean-toolchain` | the Lean project: Lean 4.33.1, formal-conjectures and Mathlib at fixed commits |
 
-The comments in the Lean files are working notes. They name internal files, runs and reviews of the project that aren't published here. We left them as they are, because the hashes are those of the files that were checked.
-A comment at the head of a file may describe an earlier state of the work; only the Lean code counts.
+The comments in the Lean files are working notes, shortened for this version. Some name internal files, runs and reviews of the project that aren't published here.
+A comment at the head of a file may describe an earlier state of the work; only the Lean code counts. `E99Hoop/Final.lean` has the same name and the same theorem in both versions, with another proof term.
 
 ## 7. Sources and credits
 
@@ -172,7 +163,7 @@ Details and licences: [`NOTICE`](NOTICE).
 
 ## 8. How AI was used
 
-- The mathematics, the Lean code, the certificates and the texts of this repository were produced by AI systems, mainly Anthropic's Claude models, working under the author's direction between 29 November and 23 December 2026.
+- The mathematics, the Lean code, the certificates and the texts of this repository were produced by AI systems, mainly Anthropic's Claude models, working under the author's direction between 29 November and 24 December 2026.
 - OpenAI's Codex, asked by the author, contributed parts of the mathematics that Appendix B of the written proof names, and read most of an earlier version of that proof.
 - Google's Gemini was also asked about partial questions during the work. Some of its results were read while the proof was planned; by our records none of them is used in the proof.
 - The author chose the problem, set the goals and the rules of checking, decided at the main points, and is responsible for what is published here.
