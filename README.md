@@ -14,7 +14,7 @@ checks every step, has accepted it in one complete build of this project's 1,378
 **What is not claimed.**
 
 - No explicit number: the proof says that some N exists, and gives no value for it. It says nothing about any particular n.
-- No second checker has accepted the whole proof yet. A second type checker, nanoda, written in Rust and sharing no code with Lean's kernel, accepts the proof that Erdős 99 follows from the two finite certificates (theorem `erdos_99_of_certificates` with everything it rests on, 86,858 declarations, Mathlib's part included). It has not finished the two certificates themselves, nor accepted the final theorem yet: on 23 December 2026 that part was still running.
+- No second checker has accepted the whole proof yet. A second type checker, nanoda, written in Rust and sharing no code with Lean's kernel, accepts the proof that Erdős 99 follows from the two finite certificates (theorem `erdos_99_of_certificates` with everything it rests on, 86,858 declarations, Mathlib's part included). It has not checked the two certificates themselves, so it has not accepted the final theorem. That part was begun on 23 December 2026 and is paused: 402 of its 37,970 heavy checks are done, none of them refused.
 - No journal has refereed this work. No mathematician has reviewed it.
 
 ## 1. The statement
@@ -94,7 +94,7 @@ Only its statement is used, and the line above shows that the `sorry` isn't.)
 That was one machine with 12 cores and 96 GB of memory; added over the files it is about 40 hours of one core. **The largest data files need up to 32 GB each**, and Lake starts several files at once. On a machine
 with less memory, limit how many: with `LEAN_NUM_THREADS=2 lake build` two ran at a time in our test. `E99Hoop.Remaining` needs none of the data files. It proves the theorem *from* the two certificates as hypotheses.
 The times are for this repository's own files. The first time, Lake also compiles 282 small files of formal-conjectures, which `cache get` doesn't bring; that took about 42 minutes on two cores in our test.
-Our own complete build called Lean directly on the same files, with a script of ours. Through Lake we have built only a part so far, in fresh copies on Linux with the compiled Mathlib we already had: the 282 files of formal-conjectures, and `E99Hoop.Remaining` with all 558 files of the table's first line. Both ended without an error. Not tested: `lake exe cache get`, the whole `lake build`, Windows and macOS.
+Our own complete build called Lean directly on the same files, with a script of ours. On 23 and 24 December 2026 the whole package was also built through Lake, on Linux with the compiled Mathlib and formal-conjectures we already had, without an error. It was built in parts, the largest data files two at a time; the plain `lake build` at the end found everything in place and exited 0, and the check above printed the three axioms. In another copy the 282 files of formal-conjectures were built from source, without an error. Not tested: one plain `lake build` from an empty folder, `lake exe cache get`, Windows and macOS.
 
 **What you can check in about an hour:** that the statement is the one of formal-conjectures; the hashes; that no file holds `sorry`, `axiom`, `native_decide` or another way round the kernel
 (a text search); and, with the compiled Mathlib, a good part of the first line of the table. The certificates take the long run.
@@ -102,16 +102,18 @@ Our own complete build called Lean directly on the same files, with a script of 
 ## 3. What has been checked so far, and by what
 
 - **One clean build.** All 1,378 files of this repository were compiled from source by Lean 4.33.1 in a folder of their own, in two stages. The file [`SHA256SUMS`](SHA256SUMS) holds the hashes of these 1,378 files, which are the same here byte for byte, and of the package's other 59 files. Mathlib and formal-conjectures were taken in compiled form, not rebuilt.
-- **What hasn't been tested:** the whole build through `lake build`, the download with `lake exe cache get`, and any system but Linux. Section 2 says what was built through Lake.
+- **What hasn't been tested:** one plain `lake build` from an empty folder (we built the whole package through Lake, but in parts), the download with `lake exe cache get`, and any system but Linux. Section 2 says more.
 - **A second pass of the same kernel.** From the finished build, 36,118 theorems, all those outside the 566 heavy data files, were given to Lean's kernel once more, together with all 42,330 definitions and other constants. All were accepted. Of the heavy
-  files, 15 were given to it again as a whole, chosen so that every kind is represented; the other 551 were checked once, when they were compiled.
+  files, 15 were given to it again as a whole, chosen so that every kind is represented; the other 551 were checked when they were compiled, in our own build and again in the build through Lake.
 - **Damage tests.** Every damaged copy we tried was refused: a number changed, a bound lowered, a group of cases left out.
 - **A search for ways round the kernel** in all sources (`axiom`, `sorry`, `native_decide`, `implemented_by`, metaprograms and others) found none.
 - **The second checker:** nanoda (v0.4.33, commit `7aa17cf6d5ac`), a type checker for Lean written in Rust, which uses its own number library and not GMP. It has accepted `erdos_99_of_certificates` with everything it rests on: 86,858 declarations, exported by lean4export v4.33.0; 518 of the 1,378 files hold what
-  that theorem uses. This theorem says that Erdős 99 follows from the two finite certificates. **It is not the final theorem:** nanoda has not finished the two certificates themselves; on 23 December 2026 that part was still running.
+  that theorem uses. This theorem says that Erdős 99 follows from the two finite certificates. **It is not the final theorem:** nanoda has not checked the two certificates themselves; that part was begun on 23 December 2026 and is paused.
 
 These checks were made within this project, not by independent people. The build was run by the AI session that coordinated the others and also put the last file together. The second pass, the damage tests and the search were made by a separate AI session
 that had written none of the Lean files; it was a model of the same maker as those that wrote them. The second checker was written by other people; another AI session of this project ran it. Nobody outside the project has repeated the build yet. If you do, please open an issue, whatever the outcome.
+
+*Corrected on 24 December 2026: the first version of this page said that nanoda's run over the certificates was still running. It had been stopped shortly before the page was published.*
 
 ## 4. What one must trust
 
