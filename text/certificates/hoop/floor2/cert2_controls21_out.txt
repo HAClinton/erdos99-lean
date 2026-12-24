@@ -1,0 +1,26 @@
+R21b.txt: modes 21, J 3, grids 32 and 64, C = 965/1024, relative errors of the tables 9.6e-10 1.2e-09 2.5e-07 (value, first, second derivative)
+OPEN: chart 2 centre 0.000000 0.187998 0.314453 t 0.030762 (deg 5.537) half widths 0.0e+00 4.7e-10 2.3e-10 5.8e-11 depth 93, boxes in this part 881
+boxes 143527 valid 64506 (by norms 48480, on the fine grid 34400) faces 13 dropped 6881 left to chart 3 275 corners 0 depth 100, 8 s
+split boxes by size of ex: ex >= 2^-(n+1)/2, count, means: slack C ex - F at the worst vertex, first and second order, grid error, third order, rounding, half width of t, of the shape
+   0      3819  7.25e-01  8.37e-02  8.06e-03  1.24e+01  4.40e-05  7.45e-03  1.06e-02
+   1      9785  4.58e-01  7.23e-02  1.01e-02  2.65e+01  3.13e-05  5.92e-03  1.24e-02
+   2     13507  2.00e-01  3.96e-02  1.09e-02  9.14e+00  1.45e-05  4.10e-03  1.22e-02
+   3     26190  3.09e-02  5.87e-03  8.32e-03  1.78e+00  3.06e-06  1.07e-03  3.50e-03
+   4      7615  3.80e-02  8.02e-03  9.46e-03  2.34e-01  3.49e-06  2.38e-03  9.75e-03
+   5      9532  1.58e-02  3.90e-03  7.95e-03  9.76e-02  1.73e-06  1.34e-03  8.43e-03
+   6       252  2.10e-02  7.72e-03  7.06e-03  4.35e-01  4.63e-06  1.59e-03  1.07e-02
+NOT CLOSED
+A21b.txt: modes 21, J 3, grids 32 and 64, C = 965/1024, relative errors of the tables 9.6e-10 1.2e-09 2.5e-07 (value, first, second derivative)
+OPEN: chart 2 centre 0.000294 0.000000 0.500000 t 0.031243 (deg 5.624) half widths 5.8e-11 0.0e+00 1.5e-08 1.9e-09 depth 86, boxes in this part 6560
+boxes 184276 valid 82825 (by norms 52862, on the fine grid 32029) faces 4 dropped 8466 left to chart 3 768 corners 0 depth 100, 11 s
+split boxes by size of ex: ex >= 2^-(n+1)/2, count, means: slack C ex - F at the worst vertex, first and second order, grid error, third order, rounding, half width of t, of the shape
+   0      3816  7.37e-01  4.54e-02  8.34e-03  1.26e+01  4.50e-05  7.47e-03  1.06e-02
+   1     10361  5.56e-01  5.09e-02  1.14e-02  2.57e+01  3.30e-05  6.13e-03  1.27e-02
+   2     14097  3.47e-01  4.74e-02  1.23e-02  9.20e+00  1.85e-05  4.76e-03  1.38e-02
+   3     14902  1.81e-01  3.08e-02  1.12e-02  3.56e+00  1.14e-05  4.16e-03  1.27e-02
+   4     14130  9.35e-02  1.77e-02  1.02e-02  3.76e-01  6.13e-06  3.16e-03  1.24e-02
+   5     14352  4.17e-02  9.26e-03  9.46e-03  2.30e-01  3.44e-06  1.98e-03  1.09e-02
+   6     12121  1.57e-02  4.14e-03  7.47e-03  6.91e-02  1.68e-06  1.30e-03  8.76e-03
+   7      6345  4.33e-03  1.30e-03  4.82e-03  2.48e-02  5.42e-07  6.90e-04  4.56e-03
+   8       165  1.32e-03  4.73e-04  2.70e-03  9.80e-04  1.04e-07  1.72e-04  1.06e-03
+NOT CLOSED

@@ -1,0 +1,2 @@
+A21b.txt: modes 21, J 3, grids 32 and 64, C = 1024/1024, relative errors of the tables 9.6e-10 1.2e-09 2.5e-07 (value, first, second derivative)
+self-test: 169 boxes with a bound, samples above it 0, largest (sample - bound) -1.421e-04, mean gap 19.2424, max gap 767.156; monotone checks 1200, wrong sign 0; mirror defect 1.11e-16

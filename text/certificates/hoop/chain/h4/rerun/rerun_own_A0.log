@@ -1,0 +1,28 @@
+4fae5b04672ee01e817b2e1443fef9a5228728a54d8f03ca2780b6affead9a0f  own_tune.cpp
+da278d3f8dc8d16f6109ca48b8378da67ccf47b0a7c9140e07840fe8e8df42c8  A21b.txt
+tables: 2048 nodes, Fourier coefficients at |n|=70 and 100 sum to at most 3.5e-34
+A21b.txt: 21 waves, J=3, C=1.000000, P=(0.21100026, 0.00000000), |P|=0.21100026
+PART 0 of 6 (0-based, by index mod 6) of 38097 starting boxes
+MIRROR: 3517 of 6350 starting boxes, y1 >= y2
+3517 starting boxes
+  176 of 3517, 801150 boxes, 14 s
+  352 of 3517, 1922794 boxes, 31 s
+  528 of 3517, 3599710 boxes, 60 s
+  704 of 3517, 4458354 boxes, 73 s
+  880 of 3517, 5577734 boxes, 90 s
+  1056 of 3517, 6513640 boxes, 104 s
+  1232 of 3517, 7569337 boxes, 120 s
+  1408 of 3517, 8206817 boxes, 129 s
+  1584 of 3517, 9068581 boxes, 141 s
+  1760 of 3517, 9884508 boxes, 154 s
+  1936 of 3517, 11334149 boxes, 180 s
+  2112 of 3517, 12529048 boxes, 200 s
+  2288 of 3517, 13577744 boxes, 217 s
+  2464 of 3517, 14505817 boxes, 230 s
+  2640 of 3517, 15703819 boxes, 248 s
+  2816 of 3517, 17158598 boxes, 271 s
+  2992 of 3517, 18662882 boxes, 297 s
+  3168 of 3517, 19628039 boxes, 311 s
+  3344 of 3517, 20580427 boxes, 327 s
+CLOSED: F <= 1.000000 ex for A21b.txt; 21295048 boxes (V 10538882, corner 590, moved to a face 18820, outside 219621), 344 s
+ALLDONE

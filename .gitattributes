@@ -1,0 +1,5 @@
+# Every file is stored and checked out byte for byte: no line-ending conversion on any system.
+# Erdos99Lean/BandSplit.lean has Windows line endings, so even `eol=lf` would change its hash.
+* -text
+*.lean linguist-language=Lean
+E99Hoop/Cert/Data/** linguist-generated=true

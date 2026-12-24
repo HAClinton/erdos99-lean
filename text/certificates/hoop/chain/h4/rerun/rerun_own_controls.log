@@ -1,0 +1,10 @@
+tables: 2048 nodes, Fourier coefficients at |n|=70 and 100 sum to at most 3.5e-34
+R21b.txt: 21 waves, J=3, C=0.942383, P=(0.00000000, 0.21240239), |P|=0.21240239
+38097 starting boxes
+NOT CLOSED (C=0.942383) after 919492 boxes, 12 s; chart 1 centre 1.57160684466e-09 5.23868948221e-10 0.261799393455 turn 0.825584018603 radii 5.24e-10 5.24e-10 2.1e-09 1.86e-09
+  there: sides 1.000000 1.000000 1.414214, R 0.707107, ex 6.698730e-02, largest F/ex on 64x64 positions 0.935626
+tables: 2048 nodes, Fourier coefficients at |n|=70 and 100 sum to at most 3.5e-34
+A21b.txt: 21 waves, J=3, C=0.942383, P=(0.21100026, 0.00000000), |P|=0.21100026
+38097 starting boxes
+NOT CLOSED (C=0.942383) after 133972 boxes, 2 s; chart 0 centre 0.149414063024 5.23868948221e-10 0.211744202126 turn 4.12500000093 radii 5.24e-10 5.24e-10 5.24e-10 9.31e-10
+  there: sides 1.246689 1.000000 1.341683, R 0.703804, ex 1.611379e-01, largest F/ex on 64x64 positions 0.927364

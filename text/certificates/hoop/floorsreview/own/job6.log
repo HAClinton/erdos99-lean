@@ -1,0 +1,52 @@
+c814f4cfc2a5c26491098e33bc7afd8f61942438066dcd37a2acac0719a3aab3  third.cpp
+d0efb5f7b69eb63d99356ae02cc88e1bbbb25b093d23af24757a3986f883daf7  R21b.txt
+da278d3f8dc8d16f6109ca48b8378da67ccf47b0a7c9140e07840fe8e8df42c8  A21b.txt
+g++ -O3 -march=native -fopenmp -ffp-contract=off -fno-fast-math -o third third.cpp -lquadmath
+series: |series - definition| <= 2.02e-32, tail sum |a_n| n^8 <= 2.90e-15; Taylor remainders of the tables (summed) 1.2e-17 6.4e-14 2.9e-10
+mirror line 90 deg: holds on the integers, u1 <= u2 covered
+R21b.txt: 21 waves, C = 1024/1024, 6613 shape cells of side at most 1/32, running 0 to 6613, 10 threads
+  10581 of 211616 items, 132 s
+  21162 of 211616 items, 257 s
+  31743 of 211616 items, 381 s
+  42324 of 211616 items, 504 s
+  52905 of 211616 items, 624 s
+  63486 of 211616 items, 736 s
+  74067 of 211616 items, 856 s
+  84648 of 211616 items, 976 s
+  95229 of 211616 items, 1085 s
+  105810 of 211616 items, 1199 s
+  116391 of 211616 items, 1309 s
+  126972 of 211616 items, 1439 s
+  137553 of 211616 items, 1546 s
+  148134 of 211616 items, 1660 s
+  158715 of 211616 items, 1786 s
+  169296 of 211616 items, 1904 s
+  179877 of 211616 items, 2026 s
+  190458 of 211616 items, 2136 s
+  201039 of 211616 items, 2257 s
+boxes 359643610: closed by norms 2625007, grid 32 121293929, finer grid 51369979, hull 25332, outside 4613366; leaf volume / volume = 1.000000000; 2410 s
+CLOSED: F <= 1024/1024 ex, cells 0 to 6613 of 6613
+series: |series - definition| <= 4.01e-32, tail sum |a_n| n^8 <= 4.20e-15; Taylor remainders of the tables (summed) 1.2e-17 6.5e-14 2.9e-10
+mirror line 0 deg: holds on the integers, u1 <= u2 covered
+A21b.txt: 21 waves, C = 1024/1024, 6613 shape cells of side at most 1/32, running 0 to 6613, 10 threads
+  10581 of 211616 items, 125 s
+  21162 of 211616 items, 257 s
+  31743 of 211616 items, 374 s
+  42324 of 211616 items, 498 s
+  52905 of 211616 items, 623 s
+  63486 of 211616 items, 759 s
+  74067 of 211616 items, 872 s
+  84648 of 211616 items, 993 s
+  95229 of 211616 items, 1124 s
+  105810 of 211616 items, 1256 s
+  116391 of 211616 items, 1380 s
+  126972 of 211616 items, 1493 s
+  137553 of 211616 items, 1618 s
+  148134 of 211616 items, 1747 s
+  158715 of 211616 items, 1873 s
+  169296 of 211616 items, 1992 s
+  179877 of 211616 items, 2131 s
+  190458 of 211616 items, 2253 s
+  201039 of 211616 items, 2387 s
+boxes 358917444: closed by norms 2435898, grid 32 119107101, finer grid 53489390, hull 23000, outside 4509141; leaf volume / volume = 1.000000000; 2518 s
+CLOSED: F <= 1024/1024 ex, cells 0 to 6613 of 6613

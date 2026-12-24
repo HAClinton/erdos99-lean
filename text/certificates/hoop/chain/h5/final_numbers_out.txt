@@ -1,0 +1,15 @@
+cells with a list: 4712 of 4800 tilt cells, 568 lists, 1390 windows, 1335 templates, 22699 points put in, 20609 sites taken out
+Lemma 4.6: cost <= 0.386139; below .3870: True
+family (1,0): 16 cells within X, used on 16
+family (4,1): 4 cells within X, used on 4
+family (3,1): 13 cells within X, used on 13
+family (5,2): 3 cells within X, used on 3
+family (2,1): 32 cells within X, used on 32
+family (3,2): 8 cells within X, used on 8
+family (4,3): 7 cells within X, used on 7
+without the families and Lemma 4.6: largest 0.433013, cells above .4037: 88
+F1 = 0.393059 on cell 2719, least f 0.3415, mean f <= 0.365451, mean (f - .3540)^+ <= 0.0127134, mean (f - .375)^+ <= 0.0021032
+q = b - 1.0338 (F - c0) = 0.0497435; 2 pi eta/q <= l2 = 1.6059; h(pi) >= 1.6871
+(i) at l1 = 1.0: True   (ii) slack at l1 >= 0.01228, at l2 >= 0.01008   (iii) l2 < h(pi): True
+CLOSES (Lemma 4.9): True
+the two inequalities alone: 1.6059 < 1.2384: False

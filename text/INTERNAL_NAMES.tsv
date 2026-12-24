@@ -1,0 +1,109 @@
+kind	name	times	in
+path	../HELPERS_COMMON.md	1	verify.py
+path	../codexcore/certificate/cert2_safe.cpp	2	PROOF_FINAL.md
+path	../codexcore/certificate/mk_safe.py	1	PROOF_FINAL.md
+path	../codexcore/certificate/safe_R.log	1	PROOF_FINAL.md
+path	CHAIN2.md	1	PROOF_FINAL.md
+path	CHANGES.md	1	PROOF_FINAL.md
+path	CHANGES3.md	2	PROOF_FINAL.md
+path	CODEX_REPLY.md	2	PROOF_FINAL.md
+path	HELPERS_COMMON.md	1	check_sk263.py
+path	L2_PRICE.md	1	PROOF_FINAL.md
+path	L4_THEOREM.md	1	PROOF_FINAL.md
+path	L9_SHORT.md	4	PROOF_FINAL.md
+path	LEMMA_W.md	1	sk280_exact.py
+path	REVIEW_SK287.md	2	PROOF_FINAL.md, third.cpp
+path	REVIEW_SK292.md	3	PROOF_FINAL.md
+path	TABLES.md	2	mktable.py
+path	UPPER_SHORT.md	1	PROOF_FINAL.md
+path	WALLGAP.md	1	check_walls.py
+path	data/erdos-99/CONFIRMED.md	1	PROOF_FINAL.md
+path	data/erdos-99/FIELD_2026-12-22.md	1	PROOF_FINAL.md
+path	data/erdos-99/codexcore/	1	PROOF_FINAL.md
+path	data/erdos-99/codexcore/certificate/mk_safe.py	1	mk_safe.py
+path	data/erdos-99/codexcore/hoop/phasefloor/	1	PROOF_FINAL.md
+path	data/erdos-99/hoop/	3	PROOF_FINAL.md
+path	data/erdos-99/hoop/chain/h2/check_constants.py	1	PROOF_FINAL.md
+path	data/erdos-99/hoop/chain/h5/cert_small.json	1	PROOF_FINAL.md
+path	data/erdos-99/hoop/chain/r3/check_walls.py	1	PROOF_FINAL.md
+path	data/erdos-99/hoop/curve/PROOF_A_EXCHANGE.md	1	PROOF_FINAL.md
+path	data/erdos-99/hoop/curvereview/REVIEW_SK275.md	1	PROOF_FINAL.md
+path	data/erdos-99/hoop/gainreview/frozen/GAIN30.md	1	PROOF_FINAL.md
+path	data/erdos-99/hoop/wallgap/walls.json	1	PROOF_FINAL.md
+path	data/erdos-99/hoopreview/outside/erdos99.tex	2	PROOF_FINAL.md
+path	gainreview/REVIEW_SK293.md	4	PROOF_FINAL.md
+path	gainreview/frozen/GAIN30.md	2	PROOF_FINAL.md
+path	gainreview/sk293_wall.py	1	PROOF_FINAL.md
+path	hoop/curve/PROOF_A_EXCHANGE.md	1	PROOF_FINAL.md
+path	hoop/wholereview2/certs/cert2_tight.cpp	1	mk_safe.py
+referee	Referee sk263	1	verify.py
+referee	Referee sk267	1	own267.py
+referee	Referee sk274	2	own.cpp, own_tune.cpp
+referee	Referee sk280	1	sk280_exact.py
+referee	Referee sk287	1	third.cpp
+referee	referee sk280	1	check_families.py
+referee	referee sk287	1	PROOF_FINAL.md
+referee	sk263	2	check_sk263.py, run_parts.py
+referee	sk274_exact_out	1	own_tune.cpp
+referee	sk279	1	PROOF_FINAL.md
+referee	sk280_exact	7	PROOF_FINAL.md, check_families.py, final_numbers.py, sk280_exact.py
+referee	sk281	1	PROOF_FINAL.md
+referee	sk282	2	PROOF_FINAL.md
+referee	sk283	2	PROOF_FINAL.md
+referee	sk286	3	PROOF_FINAL.md
+referee	sk291	2	cert2_safe.cpp, cert2_tight.cpp
+referee	sk293_wall	1	PROOF_FINAL.md
+registry-id	BAREHOOP:LEM-G0	2	PROOF_FINAL.md
+registry-id	CALREV2:UNIFORM	1	PROOF_FINAL.md
+registry-id	COUNTR:RIMNET21	2	PROOF_FINAL.md
+registry-id	COUNTR:WALL30	4	PROOF_FINAL.md, check_walls.py
+registry-id	CURVE:DISK30	1	PROOF_FINAL.md
+registry-id	CURVE:EXCH30	1	PROOF_FINAL.md
+registry-id	CURVE:FREEWALL	2	PROOF_FINAL.md
+registry-id	CURVE:LB30-BENT	1	PROOF_FINAL.md
+registry-id	CURVE:ROWS	2	PROOF_FINAL.md
+registry-id	CURVE:TRACE30	1	PROOF_FINAL.md
+registry-id	CURVE:TWOLAT	3	PROOF_FINAL.md
+registry-id	E77REV:OWN	3	PROOF_FINAL.md, check_walls.py
+registry-id	FIXR:X1	1	PROOF_FINAL.md
+registry-id	FLOOR2:CERT21	4	PROOF_FINAL.md, third.cpp
+registry-id	FLOOR2:NET	3	PROOF_FINAL.md
+registry-id	FLOOR30:C30	1	PROOF_FINAL.md
+registry-id	FLOOR30:GAIN	2	PROOF_FINAL.md
+registry-id	FLOOR30:GRAIN	2	PROOF_FINAL.md
+registry-id	FLOOR:HALF	2	PROOF_FINAL.md
+registry-id	FLOOR:MIRROR	1	third.cpp
+registry-id	FLOOR:MW	10	PROOF_FINAL.md, cert2.cpp, cert2_safe.cpp, cert2_tight.cpp
+registry-id	FLOORSR:FACE	1	PROOF_FINAL.md
+registry-id	GAINR:BOX	2	PROOF_FINAL.md
+registry-id	GAINR:CSTAR	2	PROOF_FINAL.md
+registry-id	GAINR:END	2	PROOF_FINAL.md
+registry-id	GAINR:RIM	2	PROOF_FINAL.md
+registry-id	GLUE:FINE	2	PROOF_FINAL.md
+registry-id	GLUE:INPLACE	2	PROOF_FINAL.md
+registry-id	GLUE:RIMPRICE	2	PROOF_FINAL.md
+registry-id	HOOPRED:HR-LEX	1	PROOF_FINAL.md
+registry-id	HOOPSIZE:HS-EVEN	2	PROOF_FINAL.md
+registry-id	HOOPSTAB:CONV	3	PROOF_FINAL.md
+registry-id	HOOPSTAB:STAB	2	PROOF_FINAL.md
+registry-id	HOOPSTAB:THM-U	2	PROOF_FINAL.md
+registry-id	HOOPSTAB:URIG	2	PROOF_FINAL.md
+registry-id	HOOPSYN:CC-EVEN	2	PROOF_FINAL.md
+registry-id	HOOPSYN:CC-FLATRUN	2	PROOF_FINAL.md
+registry-id	HOOPSYN:CC-TILT	2	PROOF_FINAL.md
+registry-id	HOOPSYN:CD-CIRC	2	PROOF_FINAL.md
+registry-id	HOOPSYN:WAVE	2	PROOF_FINAL.md
+registry-id	RELAYR:COUNT	2	PROOF_FINAL.md
+registry-id	RELAYR:UP	3	PROOF_FINAL.md
+registry-id	SEAM:LEMD	2	PROOF_FINAL.md
+registry-id	SEAM:RIMPRICE	1	PROOF_FINAL.md
+registry-id	SEAM:THM-A	1	PROOF_FINAL.md
+registry-id	SEAM:THM-B	2	PROOF_FINAL.md
+registry-id	TRACER:LB3016	1	PROOF_FINAL.md
+registry-id	UPPERR:LAST	1	PROOF_FINAL.md
+registry-id	WALLGAP2:CELLS	1	PROOF_FINAL.md
+registry-id	WALLGAP:ALLTILTS	2	PROOF_FINAL.md
+registry-id	WALLGAP:LEMMA-W	2	PROOF_FINAL.md
+registry-id	WALLGAPR:WCAP	2	PROOF_FINAL.md
+registry-id	XYZ:ABC	1	PROOF_FINAL.md
+run	push WALLGAP	1	check_families.py

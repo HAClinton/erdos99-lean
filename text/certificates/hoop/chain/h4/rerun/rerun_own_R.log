@@ -1,0 +1,153 @@
+4fae5b04672ee01e817b2e1443fef9a5228728a54d8f03ca2780b6affead9a0f  own_tune.cpp
+d0efb5f7b69eb63d99356ae02cc88e1bbbb25b093d23af24757a3986f883daf7  R21b.txt
+tables: 2048 nodes, Fourier coefficients at |n|=70 and 100 sum to at most 3.5e-34
+R21b.txt: 21 waves, J=3, C=1.000000, P=(0.00000000, 0.21240239), |P|=0.21240239
+PART 0 of 6 (0-based, by index mod 6) of 38097 starting boxes
+MIRROR: 3517 of 6350 starting boxes, y1 >= y2
+3517 starting boxes
+  176 of 3517, 935354 boxes, 13 s
+  352 of 3517, 2243484 boxes, 31 s
+  528 of 3517, 4186656 boxes, 61 s
+  704 of 3517, 5339162 boxes, 82 s
+  880 of 3517, 6622102 boxes, 102 s
+  1056 of 3517, 7718010 boxes, 118 s
+  1232 of 3517, 8829392 boxes, 136 s
+  1408 of 3517, 9633890 boxes, 150 s
+  1584 of 3517, 10613962 boxes, 168 s
+  1760 of 3517, 11480815 boxes, 184 s
+  1936 of 3517, 12770074 boxes, 211 s
+  2112 of 3517, 14008145 boxes, 237 s
+  2288 of 3517, 15148299 boxes, 255 s
+  2464 of 3517, 16222296 boxes, 271 s
+  2640 of 3517, 17697324 boxes, 295 s
+  2816 of 3517, 19415527 boxes, 325 s
+  2992 of 3517, 21263445 boxes, 357 s
+  3168 of 3517, 22556435 boxes, 378 s
+  3344 of 3517, 23611832 boxes, 395 s
+CLOSED: F <= 1.000000 ex for R21b.txt; 24391108 boxes (V 12073323, corner 572, moved to a face 31171, outside 246835), 405 s
+tables: 2048 nodes, Fourier coefficients at |n|=70 and 100 sum to at most 3.5e-34
+R21b.txt: 21 waves, J=3, C=1.000000, P=(0.00000000, 0.21240239), |P|=0.21240239
+PART 1 of 6 (0-based, by index mod 6) of 38097 starting boxes
+MIRROR: 3501 of 6350 starting boxes, y1 >= y2
+3501 starting boxes
+  176 of 3501, 1182225 boxes, 16 s
+  352 of 3501, 2212115 boxes, 29 s
+  528 of 3501, 3606429 boxes, 49 s
+  704 of 3501, 4716469 boxes, 65 s
+  880 of 3501, 6159786 boxes, 86 s
+  1056 of 3501, 7572979 boxes, 106 s
+  1232 of 3501, 8934783 boxes, 126 s
+  1408 of 3501, 9893677 boxes, 139 s
+  1584 of 3501, 11086355 boxes, 156 s
+  1760 of 3501, 12573958 boxes, 178 s
+  1936 of 3501, 13911251 boxes, 197 s
+  2112 of 3501, 15179217 boxes, 214 s
+  2288 of 3501, 16077008 boxes, 227 s
+  2464 of 3501, 17348426 boxes, 246 s
+  2640 of 3501, 18480440 boxes, 262 s
+  2816 of 3501, 19770021 boxes, 280 s
+  2992 of 3501, 20663537 boxes, 292 s
+  3168 of 3501, 22272738 boxes, 318 s
+  3344 of 3501, 23644675 boxes, 339 s
+CLOSED: F <= 1.000000 ex for R21b.txt; 24881844 boxes (V 12348090, corner 572, moved to a face 19431, outside 188021), 363 s
+tables: 2048 nodes, Fourier coefficients at |n|=70 and 100 sum to at most 3.5e-34
+R21b.txt: 21 waves, J=3, C=1.000000, P=(0.00000000, 0.21240239), |P|=0.21240239
+PART 2 of 6 (0-based, by index mod 6) of 38097 starting boxes
+MIRROR: 3483 of 6350 starting boxes, y1 >= y2
+3483 starting boxes
+  175 of 3483, 1116428 boxes, 22 s
+  350 of 3483, 2101465 boxes, 43 s
+  525 of 3483, 3324064 boxes, 69 s
+  700 of 3483, 4837126 boxes, 104 s
+  875 of 3483, 6201536 boxes, 136 s
+  1050 of 3483, 7759025 boxes, 176 s
+  1225 of 3483, 9066557 boxes, 208 s
+  1400 of 3483, 10012219 boxes, 231 s
+  1575 of 3483, 10674313 boxes, 244 s
+  1750 of 3483, 11664970 boxes, 265 s
+  1925 of 3483, 12969423 boxes, 289 s
+  2100 of 3483, 13916970 boxes, 306 s
+  2275 of 3483, 15169425 boxes, 329 s
+  2450 of 3483, 16244519 boxes, 351 s
+  2625 of 3483, 17733782 boxes, 381 s
+  2800 of 3483, 19135863 boxes, 410 s
+  2975 of 3483, 20311021 boxes, 433 s
+  3150 of 3483, 21402603 boxes, 455 s
+  3325 of 3483, 22968856 boxes, 490 s
+CLOSED: F <= 1.000000 ex for R21b.txt; 25461301 boxes (V 12636953, corner 514, moved to a face 27767, outside 189850), 587 s
+tables: 2048 nodes, Fourier coefficients at |n|=70 and 100 sum to at most 3.5e-34
+R21b.txt: 21 waves, J=3, C=1.000000, P=(0.00000000, 0.21240239), |P|=0.21240239
+PART 3 of 6 (0-based, by index mod 6) of 38097 starting boxes
+MIRROR: 3574 of 6349 starting boxes, y1 >= y2
+3574 starting boxes
+  179 of 3574, 1135765 boxes, 24 s
+  358 of 3574, 2301244 boxes, 46 s
+  537 of 3574, 3875303 boxes, 78 s
+  716 of 3574, 4922604 boxes, 98 s
+  895 of 3574, 6509574 boxes, 128 s
+  1074 of 3574, 7410532 boxes, 145 s
+  1253 of 3574, 8909266 boxes, 177 s
+  1432 of 3574, 9824979 boxes, 195 s
+  1611 of 3574, 10951281 boxes, 217 s
+  1790 of 3574, 12209016 boxes, 241 s
+  1969 of 3574, 13299383 boxes, 262 s
+  2148 of 3574, 14545082 boxes, 286 s
+  2327 of 3574, 15280724 boxes, 299 s
+  2506 of 3574, 16368022 boxes, 319 s
+  2685 of 3574, 17208753 boxes, 333 s
+  2864 of 3574, 18423893 boxes, 355 s
+  3043 of 3574, 19521205 boxes, 376 s
+  3222 of 3574, 20827591 boxes, 401 s
+  3401 of 3574, 21981981 boxes, 424 s
+CLOSED: F <= 1.000000 ex for R21b.txt; 23903339 boxes (V 11846492, corner 551, moved to a face 27025, outside 212827), 523 s
+tables: 2048 nodes, Fourier coefficients at |n|=70 and 100 sum to at most 3.5e-34
+R21b.txt: 21 waves, J=3, C=1.000000, P=(0.00000000, 0.21240239), |P|=0.21240239
+PART 4 of 6 (0-based, by index mod 6) of 38097 starting boxes
+MIRROR: 3479 of 6349 starting boxes, y1 >= y2
+3479 starting boxes
+  174 of 3479, 931409 boxes, 20 s
+  348 of 3479, 1938668 boxes, 44 s
+  522 of 3479, 3118735 boxes, 70 s
+  696 of 3479, 4369040 boxes, 99 s
+  870 of 3479, 5144225 boxes, 113 s
+  1044 of 3479, 6151661 boxes, 133 s
+  1218 of 3479, 7191243 boxes, 153 s
+  1392 of 3479, 8252507 boxes, 170 s
+  1566 of 3479, 9237105 boxes, 188 s
+  1740 of 3479, 10144525 boxes, 203 s
+  1914 of 3479, 10892708 boxes, 216 s
+  2088 of 3479, 12039571 boxes, 236 s
+  2262 of 3479, 13102044 boxes, 257 s
+  2436 of 3479, 14370517 boxes, 282 s
+  2610 of 3479, 16092697 boxes, 321 s
+  2784 of 3479, 16930637 boxes, 337 s
+  2958 of 3479, 18113936 boxes, 359 s
+  3132 of 3479, 19303867 boxes, 383 s
+  3306 of 3479, 20333241 boxes, 403 s
+CLOSED: F <= 1.000000 ex for R21b.txt; 21472323 boxes (V 10628865, corner 370, moved to a face 21598, outside 217332), 445 s
+tables: 2048 nodes, Fourier coefficients at |n|=70 and 100 sum to at most 3.5e-34
+R21b.txt: 21 waves, J=3, C=1.000000, P=(0.00000000, 0.21240239), |P|=0.21240239
+PART 5 of 6 (0-based, by index mod 6) of 38097 starting boxes
+MIRROR: 3509 of 6349 starting boxes, y1 >= y2
+3509 starting boxes
+  176 of 3509, 927031 boxes, 19 s
+  352 of 3509, 2156938 boxes, 46 s
+  528 of 3509, 3116194 boxes, 67 s
+  704 of 3509, 4246084 boxes, 91 s
+  880 of 3509, 5312413 boxes, 115 s
+  1056 of 3509, 6450665 boxes, 140 s
+  1232 of 3509, 7728763 boxes, 172 s
+  1408 of 3509, 8808070 boxes, 198 s
+  1584 of 3509, 10479446 boxes, 242 s
+  1760 of 3509, 12337593 boxes, 290 s
+  1936 of 3509, 14026777 boxes, 334 s
+  2112 of 3509, 15123802 boxes, 359 s
+  2288 of 3509, 16302149 boxes, 387 s
+  2464 of 3509, 17502995 boxes, 416 s
+  2640 of 3509, 18576684 boxes, 439 s
+  2816 of 3509, 19458898 boxes, 451 s
+  2992 of 3509, 20744754 boxes, 470 s
+  3168 of 3509, 21892222 boxes, 486 s
+  3344 of 3509, 23293103 boxes, 515 s
+CLOSED: F <= 1.000000 ex for R21b.txt; 24807562 boxes (V 12287130, corner 743, moved to a face 36147, outside 235325), 562 s
+ALLDONE

@@ -1,0 +1,34 @@
+3002f6649cd62d9e03ae1ad2a5707e019ae3dd64e31310f2b2e030c9f7accc49  own.cpp
+d0efb5f7b69eb63d99356ae02cc88e1bbbb25b093d23af24757a3986f883daf7  R21b.txt
+da278d3f8dc8d16f6109ca48b8378da67ccf47b0a7c9140e07840fe8e8df42c8  A21b.txt
+tables: 2048 nodes, Fourier coefficients at |n|=70 and 100 sum to at most 3.5e-34
+R21b.txt: 21 waves, J=3, C=1.000000, P=(0.00000000, 0.21240239), |P|=0.21240239
+self-test: 678 boxes, 0 violations of |f - linear part| <= quadratic term, largest share used 0.3735; 39748 admissible samples, largest F/ex 0.9308
+position bound: accepted a level below a sampled value 0 times (must be 0); accepted sampled max + 1% of the coefficient sum 400 of 400
+tables: 2048 nodes, Fourier coefficients at |n|=70 and 100 sum to at most 3.5e-34
+A21b.txt: 21 waves, J=3, C=1.000000, P=(0.21100026, 0.00000000), |P|=0.21100026
+self-test: 678 boxes, 0 violations of |f - linear part| <= quadratic term, largest share used 0.4601; 39748 admissible samples, largest F/ex 0.9168
+position bound: accepted a level below a sampled value 0 times (must be 0); accepted sampled max + 1% of the coefficient sum 400 of 400
+tables: 2048 nodes, Fourier coefficients at |n|=70 and 100 sum to at most 3.5e-34
+R21b.txt: 21 waves, J=3, C=1.000000, P=(0.00000000, 0.21240239), |P|=0.21240239
+38097 starting boxes
+  1905 of 38097, 10331288 boxes, 267 s
+  3810 of 38097, 20487987 boxes, 525 s
+  5715 of 38097, 31802080 boxes, 818 s
+  7620 of 38097, 42134072 boxes, 1074 s
+  9525 of 38097, 53726794 boxes, 1383 s
+  11430 of 38097, 64171205 boxes, 1640 s
+  13335 of 38097, 74377635 boxes, 1899 s
+  15240 of 38097, 83035439 boxes, 2119 s
+  17145 of 38097, 93072534 boxes, 2373 s
+  19050 of 38097, 103394920 boxes, 2641 s
+  20955 of 38097, 113912680 boxes, 2934 s
+  22860 of 38097, 124684949 boxes, 3232 s
+  24765 of 38097, 134518744 boxes, 3478 s
+  26670 of 38097, 144371280 boxes, 3694 s
+  28575 of 38097, 155260521 boxes, 3985 s
+  30480 of 38097, 165373460 boxes, 4246 s
+  32385 of 38097, 176304546 boxes, 4522 s
+  34290 of 38097, 188568737 boxes, 4866 s
+  36195 of 38097, 198997624 boxes, 5128 s
+CLOSED: F <= 1.000000 ex for R21b.txt; 209676824 boxes (V 103901441, corner 3322, moved to a face 163139, outside 1905395), 5388 s

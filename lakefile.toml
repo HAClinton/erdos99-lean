@@ -1,0 +1,31 @@
+name = "erdos99"
+version = "1.0.0"
+keywords = ["math", "discrete geometry", "Erdős problems"]
+license = "Apache-2.0"
+defaultTargets = ["E99Hoop"]
+
+# No lean options are set here: the files were checked with Lean's defaults.
+
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures"
+rev = "9097e2f90e66d2f6244209cb1c07f7120d17ec53"
+
+# The proof, with the final theorem in E99Hoop/Final.lean. That file imports, directly or not, every Lean file of this repository.
+[[lean_lib]]
+name = "E99Hoop"
+globs = ["E99Hoop.+"]
+
+# The definitions, and the reduction to the last case.
+[[lean_lib]]
+name = "Erdos99Lean"
+globs = ["Erdos99Lean.+"]
+
+# Fifteen modules of the project erdos99-reduction (see NOTICE).
+[[lean_lib]]
+name = "Reduction"
+globs = ["Reduction.+"]
+
+[[lean_lib]]
+name = "SkeletonChain"
+globs = ["SkeletonChain.+"]

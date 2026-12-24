@@ -1,0 +1,9 @@
+cell 2400, first window: 8 added points, least margins lo - height: ['0.000343', '0.021251', '0.240853', '0.280216']
+maxy: point 6, margin before 0.240853, raised by .001
+   ownreview/own267.py: ['FAILED CHECKS: 0 {}']
+   e77review/b_ver/verify.py: ['FAILED CHECKS: 0 ']
+   e77review/check_sk263.py: ['{"part": 0, "parts": 1, "mut": "", "fails": {"T": 0, "W1": 0, "W2": 0}, "first": "", "conf']
+top: point 7, margin before 0.000343, raised by .001
+   ownreview/own267.py: ["FAILED CHECKS: 1 {'W1 a': 1}"]
+   e77review/b_ver/verify.py: ["FAILED CHECKS: 1 {'W1': 1}"]
+   e77review/check_sk263.py: ['{"part": 0, "parts": 1, "mut": "", "fails": {"T": 0, "W1": 1, "W2": 0}, "first": "", "conf']

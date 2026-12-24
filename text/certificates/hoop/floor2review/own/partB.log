@@ -1,0 +1,53 @@
+4fae5b04672ee01e817b2e1443fef9a5228728a54d8f03ca2780b6affead9a0f  own_tune.cpp
+da278d3f8dc8d16f6109ca48b8378da67ccf47b0a7c9140e07840fe8e8df42c8  A21b.txt
+tables: 2048 nodes, Fourier coefficients at |n|=70 and 100 sum to at most 3.5e-34
+A21b.txt: 21 waves, J=3, C=1.000000, P=(0.21100026, 0.00000000), |P|=0.21100026
+PART 4 of 6 (0-based, by index mod 6) of 38097 starting boxes
+MIRROR: 3479 of 6349 starting boxes, y1 >= y2
+3479 starting boxes
+  174 of 3479, 878548 boxes, 24 s
+  348 of 3479, 1796701 boxes, 56 s
+  522 of 3479, 2871990 boxes, 91 s
+  696 of 3479, 3911444 boxes, 128 s
+  870 of 3479, 4651191 boxes, 148 s
+  1044 of 3479, 5490798 boxes, 170 s
+  1218 of 3479, 6386958 boxes, 193 s
+  1392 of 3479, 7308894 boxes, 219 s
+  1566 of 3479, 8252990 boxes, 246 s
+  1740 of 3479, 9086614 boxes, 270 s
+  1914 of 3479, 9812893 boxes, 290 s
+  2088 of 3479, 10714114 boxes, 315 s
+  2262 of 3479, 11751529 boxes, 345 s
+  2436 of 3479, 12815427 boxes, 377 s
+  2610 of 3479, 14419272 boxes, 437 s
+  2784 of 3479, 15169257 boxes, 460 s
+  2958 of 3479, 16123037 boxes, 487 s
+  3132 of 3479, 17381321 boxes, 519 s
+  3306 of 3479, 18260914 boxes, 536 s
+CLOSED: F <= 1.000000 ex for A21b.txt; 19073715 boxes (V 9441341, corner 405, moved to a face 17949, outside 193702), 565 s
+tables: 2048 nodes, Fourier coefficients at |n|=70 and 100 sum to at most 3.5e-34
+A21b.txt: 21 waves, J=3, C=1.000000, P=(0.21100026, 0.00000000), |P|=0.21100026
+PART 5 of 6 (0-based, by index mod 6) of 38097 starting boxes
+MIRROR: 3509 of 6349 starting boxes, y1 >= y2
+3509 starting boxes
+  176 of 3509, 872474 boxes, 18 s
+  352 of 3509, 2030845 boxes, 51 s
+  528 of 3509, 2865649 boxes, 74 s
+  704 of 3509, 3876589 boxes, 100 s
+  880 of 3509, 4912728 boxes, 128 s
+  1056 of 3509, 5998449 boxes, 158 s
+  1232 of 3509, 7095555 boxes, 192 s
+  1408 of 3509, 8096130 boxes, 223 s
+  1584 of 3509, 9530567 boxes, 278 s
+  1760 of 3509, 10856944 boxes, 320 s
+  1936 of 3509, 12184037 boxes, 365 s
+  2112 of 3509, 13224588 boxes, 402 s
+  2288 of 3509, 14134147 boxes, 434 s
+  2464 of 3509, 15153114 boxes, 468 s
+  2640 of 3509, 16116959 boxes, 497 s
+  2816 of 3509, 16915199 boxes, 523 s
+  2992 of 3509, 18050984 boxes, 562 s
+  3168 of 3509, 19186880 boxes, 598 s
+  3344 of 3509, 20489637 boxes, 641 s
+CLOSED: F <= 1.000000 ex for A21b.txt; 21676238 boxes (V 10735129, corner 792, moved to a face 32288, outside 207905), 680 s
+ALLDONE

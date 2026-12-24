@@ -1,0 +1,29 @@
+v = (1,0), X = 1800/10^6, windows 3, points in the file 157: F0 <= 0.359776, C0 <= 6.9990: both programs: True; T0 (rounded up) <= 4.407000
+     k = 6, |A| = 10, |E| = 4, |F_r| = [7], lo = 0.618283, hi = 0.722404
+     k = 6, |A| = 21, |E| = 9, |F_r| = [22, 17], lo = 0.722404, hi = 0.812561
+     k = 6, |A| = 14, |E| = 6, |F_r| = [19, 13, 15], lo = 0.812561, hi = 0.864224
+v = (4,1), X = 230/10^6, windows 4, points in the file 166: F0 <= 0.351401, C0 <= 34.3601: both programs: True; T0 (rounded up) <= 3.704000
+     k = 3, |A| = 29, |E| = 2, |F_r| = [27], lo = 0.067212, hi = 0.090100
+     k = 2, |A| = 13, |E| = 2, |F_r| = [11], lo = 0.090100, hi = 0.117171
+     k = 3, |A| = 23, |E| = 2, |F_r| = [21, 19], lo = 0.117171, hi = 0.150571
+     k = 1, |A| = 8, |E| = 3, |F_r| = [6], lo = 0.150571, hi = 0.188751
+v = (3,1), X = 740/10^6, windows 3, points in the file 172: F0 <= 0.367174, C0 <= 18.6107: both programs: True; T0 (rounded up) <= 3.073000
+     k = 3, |A| = 16, |E| = 2, |F_r| = [14], lo = 0.121548, hi = 0.150785
+     k = 4, |A| = 21, |E| = 3, |F_r| = [18, 8], lo = 0.150785, hi = 0.192411
+     k = 4, |A| = 25, |E| = 7, |F_r| = [6, 25, 27], lo = 0.192411, hi = 0.239451
+v = (5,2), X = 200/10^6, windows 2, points in the file 76: F0 <= 0.362901, C0 <= 24.8581: both programs: True; T0 (rounded up) <= 3.048000
+     k = 2, |A| = 23, |E| = 4, |F_r| = [22], lo = 0.032054, hi = 0.104669
+     k = 1, |A| = 12, |E| = 4, |F_r| = [11], lo = 0.104669, hi = 0.138474
+v = (2,1), X = 1760/10^6, windows 3, points in the file 91: F0 <= 0.370440, C0 <= 12.6553: both programs: True; T0 (rounded up) <= 3.526000
+     k = 3, |A| = 19, |E| = 7, |F_r| = [20], lo = 0.199876, hi = 0.245498
+     k = 2, |A| = 7, |E| = 2, |F_r| = [5], lo = 0.245498, hi = 0.281576
+     k = 3, |A| = 10, |E| = 2, |F_r| = [11, 8], lo = 0.281576, hi = 0.325566
+v = (3,2), X = 460/10^6, windows 4, points in the file 216: F0 <= 0.368316, C0 <= 33.1403: both programs: True; T0 (rounded up) <= 3.466000
+     k = 3, |A| = 28, |E| = 4, |F_r| = [29], lo = 0.072285, hi = 0.115733
+     k = 2, |A| = 21, |E| = 6, |F_r| = [25], lo = 0.115733, hi = 0.163962
+     k = 3, |A| = 33, |E| = 6, |F_r| = [18, 40], lo = 0.163962, hi = 0.188432
+     k = 1, |A| = 3, |E| = 1, |F_r| = [2], lo = 0.188432, hi = 0.198219
+v = (4,3), X = 400/10^6, windows 2, points in the file 80: F0 <= 0.378326, C0 <= 26.6976: both programs: True; T0 (rounded up) <= 2.467000
+     k = 2, |A| = 22, |E| = 4, |F_r| = [23], lo = 0.070181, hi = 0.104390
+     k = 1, |A| = 12, |E| = 4, |F_r| = [15], lo = 0.104390, hi = 0.141973
+ALL SEVEN FAMILIES PASS BOTH PROGRAMS: True
