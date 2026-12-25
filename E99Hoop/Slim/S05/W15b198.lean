@@ -12,8 +12,8 @@ The tables are our solutions of the linear program for these dual vectors, scale
 * `existsWave_of_condC`: **from (C) for the two functions, `ExistsWave 0.198`**;
 * `existsWave_of_sortedCert`: the same from the two certificates in the sorted form a kernel check supplies.
 
-(C) for these two functions is a hypothesis of this file; `E99Hoop/Slim/W6/CertZR.lean` (the first) and
-`E99Hoop/Slim/W6/CertZ.lean` (the second) prove it.
+(C) for these two functions is a hypothesis of this file; `E99Hoop/Slim/W6/CertLR.lean` (the first) and
+`E99Hoop/Slim/W6/CertL.lean` (the second) prove it.
 The theorems used are those of `E99Hoop/Wave/`, the general form is `E99Hoop/Slim/S05/Pair.lean`.
 -/
 
@@ -24,7 +24,7 @@ namespace E99Hoop.Slim.S05.W15b198
 
 noncomputable section
 
-/-- Table R of this pair (`R15_198.txt`). -/
+/-- Table R of this pair. -/
 def tableR : List IntWave := [
   ⟨-1, 0, (19184, 8197), [(-4814, -1702), (-743, -465), (137, -282)], [(-11023, -7293), (-4826, -821), (-589, -153)]⟩,
   ⟨1, 1, (19184, 8197), [(4814, 1702), (743, 465), (-137, 282)], [(-11023, -7293), (-4826, -821), (-589, -153)]⟩,
@@ -42,7 +42,7 @@ def tableR : List IntWave := [
   ⟨-1, 2, (644, 508), [(694, 664), (-640, 355), (97, -181)], [(2021, -2626), (701, -405), (-4, 383)]⟩,
   ⟨1, 3, (644, 508), [(-694, -664), (640, -355), (-97, 181)], [(2021, -2626), (701, -405), (-4, 383)]⟩]
 
-/-- Table A of this pair (`A15_198.txt`). -/
+/-- Table A of this pair. -/
 def tableA : List IntWave := [
   ⟨0, 1, (0, 19696), [(6400, 0), (3697, 0), (2817, 0)], [(0, -10742), (0, -3964), (0, -2564)]⟩,
   ⟨1, 1, (21744, -11179), [(-3020, 1342), (-1086, 1744), (-500, -100)], [(-9951, -699), (-131, 1836), (817, 1100)]⟩,

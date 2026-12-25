@@ -2,7 +2,9 @@ import E99Hoop.Slim.W3.RayZero
 import E99Hoop.Slim.W3.RayQ
 
 /-!
-# The zero shape by rays: the kernel's side
+# The zero shape by rays: the test with fractions
+
+In this package the kernel evaluates `zeroN` (`ZeroN.lean`), the same test with whole numbers; if it passes, then `zeroB` of `ZeroCov.lean` does.
 
 * `Tiny`: the box `[0, xa] × [0, xv]²` with the margins at its seven other corners and its losses; `Tiny.B`, `Tiny.Ok`; `inX`, `inZ`: the least margin on a part of its faces;
 * `coneT`: a tree of cuts of the face `a = W`; the leaves: `t` from the tiny box to a border where the margin 0 is given, `r k` from the tiny box to a record, `q k w` from a record

@@ -2,4 +2,6 @@
 # Erdos99Lean/BandSplit.lean has Windows line endings, so even `eol=lf` would change its hash.
 * -text
 *.lean linguist-language=Lean
-E99Hoop/Cert/Data/** linguist-generated=true
+E99Hoop/Slim/S04/Dat/** linguist-generated=true
+E99Hoop/Slim/W6/Fast/** linguist-generated=true
+E99Hoop/Slim/W6/Tip/** linguist-generated=true

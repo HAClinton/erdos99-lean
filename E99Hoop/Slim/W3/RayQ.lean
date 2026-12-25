@@ -1,7 +1,9 @@
 import E99Hoop.Slim.W3.RayUnit
 
 /-!
-# The unit triangle by rays: the kernel's side
+# The unit triangle by rays: the test with fractions
+
+In this package the kernel evaluates `unitN` (`RayN.lean`), the same test with whole numbers; if it passes, then `unitB` here does.
 
 * `rayP_cast`, `rnU_cast`: the numbers computed in `ℚ` are those of the real statement;
 * `BT`, `unitT`: a tree of cuts of a level's box; a leaf `l k` looks up two records, on its box at the outer level `w₁` with the margin `(2 - k/64)²L` and on the shrunken box

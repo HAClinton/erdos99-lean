@@ -1,4 +1,4 @@
-import E99Hoop.Slim.W3.RayQ
+import E99Hoop.Slim.W3.RayN
 import E99Hoop.Slim.S04.JoinRay
 
 /-! Written by a script; don't edit by hand. Table A, floor .198: the unit triangle up to 2.02 degrees by rays between the 10 levels
@@ -34,39 +34,39 @@ theorem bA : raysB lA15 RUA 70 [] = true := by decide +kernel
 
 def tA0 : BT := .l 63 0
 
-theorem sA0 : unitB kAq (Cov_.insRecs RUA) 70 3034 tA0 = true := by decide +kernel
+theorem sA0 : unitB kAq (Cov_.insRecs RUA) 70 3034 tA0 = true := N.unitB_of_N N.kAN_up (by decide +kernel)
 
 def tA1 : BT := .v 1 (.l 69 0) (.v 7827 (.l 69 0) (.l 69 0))
 
-theorem sA1 : unitB kAq (Cov_.insRecs RUA) 3034 10436 tA1 = true := by decide +kernel
+theorem sA1 : unitB kAq (Cov_.insRecs RUA) 3034 10436 tA1 = true := N.unitB_of_N N.kAN_up (by decide +kernel)
 
 def tA2 : BT := .v 26385 (.v 1 (.u 2 (.l 59 0) (.o)) (.v 13193 (.u 13194 (.u 6597 (.v 6597 (.l 59 0) (.l 59 0)) (.l 59 0)) (.o)) (.l 59 0))) (.u 4642 (.l 45 0) (.o))
 
-theorem sA2 : unitB kAq (Cov_.insRecs RUA) 10436 19137 tA2 = true := by decide +kernel
+theorem sA2 : unitB kAq (Cov_.insRecs RUA) 10436 19137 tA2 = true := N.unitB_of_N N.kAN_up (by decide +kernel)
 
 def tA3 : BT := .v 40960 (.v 1 (.u 2 (.l 65 0) (.o)) (.v 40517 (.v 20259 (.u 20260 (.u 10130 (.v 10130 (.u 5065 (.v 5065 (.u 2532 (.l 65 0) (.l 65 0)) (.l 65 0)) (.l 65 0)) (.l 65 0)) (.l 65 0)) (.o)) (.u 14693 (.l 65 0) (.l 65 0))) (.u 7128 (.l 65 26385) (.o)))) (.u 6242 (.l 64 0) (.o))
 
-theorem sA3 : unitB kAq (Cov_.insRecs RUA) 19137 29387 tA3 = true := by decide +kernel
+theorem sA3 : unitB kAq (Cov_.insRecs RUA) 19137 29387 tA3 = true := N.unitB_of_N N.kAN_up (by decide +kernel)
 
 def tA4 : BT := .v 57344 (.v 1 (.u 2 (.l 61 0) (.o)) (.v 55788 (.v 27894 (.u 27895 (.u 13947 (.v 13947 (.u 6973 (.v 6974 (.v 3487 (.l 61 0) (.l 61 0)) (.l 61 0)) (.l 61 0)) (.l 61 0)) (.l 61 0)) (.o)) (.u 20013 (.l 61 0) (.l 61 0))) (.u 8503 (.l 61 40960) (.o)))) (.u 5391 (.l 63 0) (.o))
 
-theorem sA4 : unitB kAq (Cov_.insRecs RUA) 29387 40026 tA4 = true := by decide +kernel
+theorem sA4 : unitB kAq (Cov_.insRecs RUA) 29387 40026 tA4 = true := N.unitB_of_N N.kAN_up (by decide +kernel)
 
 def tA5 : BT := .v 57344 (.v 1 (.l 76 0) (.v 28672 (.l 76 0) (.l 76 0))) (.u 27363 (.v 67836 (.l 58 0) (.u 6379 (.l 58 57344) (.o))) (.o))
 
-theorem sA5 : unitB kAq (Cov_.insRecs RUA) 40026 47350 tA5 = true := by decide +kernel
+theorem sA5 : unitB kAq (Cov_.insRecs RUA) 40026 47350 tA5 = true := N.unitB_of_N N.kAN_up (by decide +kernel)
 
 def tA6 : BT := .v 65536 (.v 64901 (.v 1 (.l 58 0) (.v 32451 (.l 58 0) (.l 58 0))) (.u 30969 (.l 58 57344) (.o))) (.u 29699 (.l 62 0) (.o))
 
-theorem sA6 : unitB kAq (Cov_.insRecs RUA) 47350 53590 tA6 = true := by decide +kernel
+theorem sA6 : unitB kAq (Cov_.insRecs RUA) 47350 53590 tA6 = true := N.unitB_of_N N.kAN_up (by decide +kernel)
 
 def tA7 : BT := .v 73728 (.v 1 (.l 62 0) (.v 36864 (.u 36865 (.u 18432 (.l 62 0) (.l 62 0)) (.o)) (.l 62 0))) (.u 37099 (.l 49 65536) (.o))
 
-theorem sA7 : unitB kAq (Cov_.insRecs RUA) 53590 61518 tA7 = true := by decide +kernel
+theorem sA7 : unitB kAq (Cov_.insRecs RUA) 53590 61518 tA7 = true := N.unitB_of_N N.kAN_up (by decide +kernel)
 
 def tA8 : BT := .v 81920 (.v 1 (.u 2 (.l 62 0) (.o)) (.v 40960 (.u 40961 (.u 20480 (.v 20480 (.l 62 0) (.l 62 0)) (.l 62 0)) (.o)) (.l 62 0))) (.u 48021 (.l 50 73728) (.o))
 
-theorem sA8 : unitB kAq (Cov_.insRecs RUA) 61518 70620 tA8 = true := by decide +kernel
+theorem sA8 : unitB kAq (Cov_.insRecs RUA) 61518 70620 tA8 = true := N.unitB_of_N N.kAN_up (by decide +kernel)
 
 variable (hR : ∀ r ∈ RUA, r.Claim (tablePhi (W15b198.tableA.map IntWave.toCoef)))
 

@@ -3,6 +3,7 @@ import E99Hoop.Slim.W3.ZeroQ
 /-!
 # The zero shape by rays: the trees and the boxes of the covering
 
+* the test with fractions; in this package the kernel evaluates `zeroN` (`ZeroN.lean`), which implies `zeroB` here;
 * `ZT`: a tree of cuts of a face; `coneT` (the face `a = W`), `wallT` (the face `b₂ = V`), each with its meaning;
 * **`cov_of_cone`**: the box `[W₀, W] × [0, V']²`, from records at the level `W` and the tiny box or records at a level at most `W₀`;
 * **`cov_of_corner`**: the box `[0, W] × [0, V]²`, from the tiny box and the margin 0 on the faces `a = W` and `b₂ = V`.

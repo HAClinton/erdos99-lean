@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 type: software
 title: "Erdős Problem 99 for all large n: a Lean proof"
-version: "1.1.0"
-date-released: "2026-12-24"
+version: "1.2.0"
+date-released: "2026-12-25"
 authors:
   - given-names: "Hunter"
     family-names: "Clinton"
@@ -11,7 +11,7 @@ authors:
     orcid: "https://orcid.org/0009-0004-5873-7053"
 license: Apache-2.0
 repository-code: "https://github.com/HAClinton/erdos99-lean"
-doi: "10.5281/zenodo.25608504"
+doi: "10.5281/zenodo.25620199"
 keywords:
   - "Erdős problems"
   - "discrete geometry"
@@ -22,6 +22,6 @@ abstract: >-
   A proof in Lean 4 that for all sufficiently large n every set of n points in the plane
   with least distance 1 and the least possible diameter contains an equilateral triangle
   of side 1. No explicit bound for n is given. The theorem is Lean-checked: Lean's kernel
-  has accepted it in one complete build of this project's 1,110 files from source, on top
+  has accepted it in one complete build of this project's 1,138 files from source, on top
   of the compiled Mathlib. The proof uses two finite certificates, which the kernel checks
   by computing; they are smaller than those of version 1.0.0.

@@ -1,4 +1,4 @@
-import E99Hoop.Slim.W3.ZeroCov
+import E99Hoop.Slim.W3.ZeroN
 import E99Hoop.Slim.S04.JoinRay
 
 /-! Written by a script; don't edit by hand. Table R, floor .198: the box `a ≤ 4763`, `b₁, b₂ ≤ 4330` at the shape `(1, 1, √3)` by rays from the seven points of
@@ -39,7 +39,7 @@ def sxR : List Strip := [⟨4454, 5716, 2227, 0, 2227, 63⟩, ⟨4009, 5404, 433
 
 def svR : List Strip := [⟨0, 842, 4330, 4212, 4332, 54⟩, ⟨842, 2122, 4330, 4212, 8424, 64⟩, ⟨2122, 3300, 4330, 4212, 8424, 64⟩, ⟨3300, 4790, 4330, 4212, 8424, 64⟩]
 
-theorem zBR : zeroB lR15 kRq (Cov_.insRecs RZR) tinyR 4763 4330 zxR zvR sxR svR = true := by decide +kernel
+theorem zBR : zeroB lR15 kRq (Cov_.insRecs RZR) tinyR 4763 4330 zxR zvR sxR svR = true := N.zeroB_of_N N.kRN_up (by decide +kernel)
 
 /-- **All sorted shapes with `a ≤ 4763`, `b₂ ≤ 4330` have the margin 0**, from 16 records. -/
 theorem zeroR (hR : ∀ r ∈ RZR, r.Claim (tablePhi (W15b198.tableR.map IntWave.toCoef))) : Cov (tablePhi (W15b198.tableR.map IntWave.toCoef)) 0 4763 0 4330 0 4330 :=
